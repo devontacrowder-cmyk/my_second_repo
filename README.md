@@ -1,4 +1,4 @@
- # Creating repos wiht Github desktop
+ # Creating repos with Github desktop
 
   1. Open Github desktop
   2. create new repo and give it a name 
